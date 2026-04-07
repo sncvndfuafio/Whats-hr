@@ -1,0 +1,17 @@
+2026/04/07-15:28:23.262 2e54 Reusing MANIFEST C:\Users\Muhammad Anus\Desktop\ai_whatsapp_hr_bot\chrome_user_data\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/07-15:28:23.267 2e54 Recovering log #73
+2026/04/07-15:28:23.279 2e54 Reusing old log C:\Users\Muhammad Anus\Desktop\ai_whatsapp_hr_bot\chrome_user_data\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000073.log 
+2026/04/07-15:28:23.280 2e54 Delete type=2 #70
+2026/04/07-15:28:23.280 2e54 Delete type=2 #71
+2026/04/07-15:28:23.281 2e54 Delete type=2 #74
+2026/04/07-15:37:55.816 2e54 Level-0 table #79: started
+2026/04/07-15:37:55.915 2e54 Level-0 table #79: 1382831 bytes OK
+2026/04/07-15:37:55.919 2e54 Delete type=0 #73
+2026/04/07-15:38:01.051 2e54 Compacting 1@1 + 2@2 files
+2026/04/07-15:38:01.242 2e54 Generated table #80@1: 39680 keys, 2226054 bytes
+2026/04/07-15:38:01.323 2e54 Generated table #81@1: 14462 keys, 858864 bytes
+2026/04/07-15:38:01.323 2e54 Compacted 1@1 + 2@2 files => 3084918 bytes
+2026/04/07-15:38:01.325 2e54 compacted to: files[ 0 0 2 0 0 0 0 ]
+2026/04/07-15:38:01.326 2e54 Delete type=2 #75
+2026/04/07-15:38:01.326 2e54 Delete type=2 #76
+2026/04/07-15:38:01.326 2e54 Delete type=2 #79

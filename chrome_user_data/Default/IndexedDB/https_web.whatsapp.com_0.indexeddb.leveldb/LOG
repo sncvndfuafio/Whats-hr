@@ -1,0 +1,14 @@
+2026/04/07-19:30:25.886 3fcc Reusing MANIFEST C:\Users\Muhammad Anus\Desktop\ai_whatsapp_hr_bot - Copy\chrome_user_data\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/07-19:30:25.888 3fcc Recovering log #78
+2026/04/07-19:30:25.945 3fcc Reusing old log C:\Users\Muhammad Anus\Desktop\ai_whatsapp_hr_bot - Copy\chrome_user_data\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000078.log 
+2026/04/07-19:54:39.322 3fcc Level-0 table #84: started
+2026/04/07-19:54:39.490 3fcc Level-0 table #84: 1472398 bytes OK
+2026/04/07-19:54:39.496 3fcc Delete type=0 #78
+2026/04/07-19:54:53.885 23ac Compacting 1@1 + 2@2 files
+2026/04/07-19:54:54.334 23ac Generated table #85@1: 45920 keys, 2243272 bytes
+2026/04/07-19:54:54.514 23ac Generated table #86@1: 14897 keys, 1154391 bytes
+2026/04/07-19:54:54.515 23ac Compacted 1@1 + 2@2 files => 3397663 bytes
+2026/04/07-19:54:54.518 23ac compacted to: files[ 0 0 2 0 0 0 0 ]
+2026/04/07-19:54:54.519 23ac Delete type=2 #80
+2026/04/07-19:54:54.519 23ac Delete type=2 #81
+2026/04/07-19:54:54.519 23ac Delete type=2 #84
