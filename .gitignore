@@ -9,3 +9,4 @@ __pycache__/
 *.csv
 *.mp4
 *.zip
+node_modules/
